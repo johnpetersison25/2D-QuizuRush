@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\2D figma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96821E1E-6407-703C-3891-CC6DFFCD97B7}|Assembly-CSharp.csproj|d:\\unity\\2d figma\\assets\\scripts\\transition\\scenetran2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96821E1E-6407-703C-3891-CC6DFFCD97B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\transition\\scenetran2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96821E1E-6407-703C-3891-CC6DFFCD97B7}|Assembly-CSharp.csproj|d:\\unity\\2d figma\\assets\\scripts\\transition\\scenetran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96821E1E-6407-703C-3891-CC6DFFCD97B7}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\transition\\scenetran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sceneTran2.cs",
+              "DocumentMoniker": "D:\\Unity\\2D figma\\Assets\\scripts\\transition\\sceneTran2.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\transition\\sceneTran2.cs",
+              "ToolTip": "D:\\Unity\\2D figma\\Assets\\scripts\\transition\\sceneTran2.cs",
+              "RelativeToolTip": "Assets\\scripts\\transition\\sceneTran2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:05:44.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sceneTran.cs",
+              "DocumentMoniker": "D:\\Unity\\2D figma\\Assets\\scripts\\transition\\sceneTran.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\transition\\sceneTran.cs",
+              "ToolTip": "D:\\Unity\\2D figma\\Assets\\scripts\\transition\\sceneTran.cs",
+              "RelativeToolTip": "Assets\\scripts\\transition\\sceneTran.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:10:55.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
